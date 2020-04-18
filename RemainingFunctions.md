@@ -12,7 +12,7 @@ Obtained from https://developer.cisco.com/meraki/api/#/rest/api-endpoints/action
 * ~~GET /organizations/{organizationId}/admins~~
 * PUT /organizations/{organizationId}/admins/{id}
 ### Alert Settings
-* GET /networks/{networkId}/alertSettings
+* ~~GET /networks/{networkId}/alertSettings~~
 * PUT /networks/{networkId}/alertSettings
 ### API Usage
 * GET /organizations/{organizationId}/apiRequests
